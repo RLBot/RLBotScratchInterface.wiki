@@ -1,0 +1,47 @@
+Most blocks are part of the normal Scratch system, but there are some custom blocks that we made for Rocket League.
+
+## Controls
+These blocks control a virtual gamepad, and the gamepad controls the movement of your bot.
+
+![](https://imgur.com/gsTRRnK.png)
+
+
+### Number type controls
+These controls are normally done with thumb sticks or triggers on a gamepad. They can be set to any number between -1 and 1, including 0, -0.35, 0.7, etc.
+![](https://imgur.com/06BPXST.png)
+
+
+- Throttle: Drives forward or backward. -1 is full reverse, 0 stands still, and 1 is full forward.
+- Steering: -1 steers left, 0 goes straight, and 1 goes right.
+- Pitch: If the car is in the air, pitch makes the front of it tilt up or down. -1 tilts down and 1 tilts up.
+- Yaw: If the car is in the air, yaw makes the front of it tilt left or right. -1 tilts left and 1 tilts right.
+- Roll: If the car is in the air, roll makes the car roll left or right. 1 rolls right and -1 rolls left.
+
+### On / off type controls
+These controls are normally done with buttons on a gamepad. The blocks can be "checked" or "unchecked". You can also put in "true" or "false", or any diamond shaped block. When the block runs, the button on the virtual gamepad will be pushed down (and stay down) if it's checked, or released if unchecked. If the button is already pushed down and the block tries to push it down again, nothing will happen. **Note:** remember to release the jump button when your jump is over so you're ready to jump again in the future!
+
+- Jump: Controls the jump button.
+- Boost: Controls the boost button.
+- Handbrake: Controls the handbrake button. Also known as "power slide."
+- Use item: Controls the "use item" button. This is for rumble / spike rush game modes.
+
+## Sensing
+
+These blocks give you information about what's going on in Rocket League. A lot of them are shaped like an arrow, which means they have information in (x, y, z) format (also known as a vector).
+
+![](https://imgur.com/13EvKBa.png)
+
+![](https://imgur.com/Llgmnle.png)
+
+- 3D Location: The position of your own car on the field.
+- 3D Velocity: The velocity of your own car. Shows your speed in the x, y, and z directions.
+- Degrees to target: This block tells you how many degrees to the left or right your car would need to steer in order to line up with a certain target (like the ball, or a goal, or any x, y, z location).
+- 3D pitch: The current pitch of your car.
+- 3D roll: The current roll of your car.
+- Boost amount: How much boost your car currently has in its meter. Goes from 0 to 100.
+
+Frequently asked question: Where's 3D yaw? It was never added because the "direction" block in the motion section works well enough in most situations.
+
+![](https://imgur.com/aPNkW7G.png)
+
+![](https://imgur.com/pDawRKu.png)
