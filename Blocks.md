@@ -10,7 +10,6 @@ These blocks control a virtual gamepad, and the gamepad controls the movement of
 These controls are normally done with thumb sticks or triggers on a gamepad. They can be set to any number between -1 and 1, including 0, -0.35, 0.7, etc.
 ![](https://imgur.com/06BPXST.png)
 
-
 - Throttle: Drives forward or backward. -1 is full reverse, 0 stands still, and 1 is full forward.
 - Steering: -1 steers left, 0 goes straight, and 1 goes right.
 - Pitch: If the car is in the air, pitch makes the front of it tilt up or down. -1 tilts down and 1 tilts up.
@@ -18,7 +17,7 @@ These controls are normally done with thumb sticks or triggers on a gamepad. The
 - Roll: If the car is in the air, roll makes the car roll left or right. 1 rolls right and -1 rolls left.
 
 ### On / off type controls
-These controls are normally done with buttons on a gamepad. The blocks can be "checked" or "unchecked". You can also put in "true" or "false", or any diamond shaped block. When the block runs, the button on the virtual gamepad will be pushed down (and stay down) if it's checked, or released if unchecked. If the button is already pushed down and the block tries to push it down again, nothing will happen. **Note:** remember to release the jump button when your jump is over so you're ready to jump again in the future!
+These controls are normally done with buttons on a gamepad. The blocks can be "checked" or "unchecked" by clicking in the white area, like a normal checkbox on a webpage. You can also put in any diamond shaped block. When the block runs, the button on the virtual gamepad will be pushed down (and stay down) if it's checked, or released if unchecked. If the button is already pushed down and the block tries to push it down again, nothing will happen. **Note:** remember to release the jump button when your jump is over so you're ready to jump again in the future!
 
 - Jump: Controls the jump button.
 - Boost: Controls the boost button.
@@ -33,14 +32,18 @@ These blocks give you information about what's going on in Rocket League. A lot 
 
 ![](https://imgur.com/Llgmnle.png)
 
-- 3D Location: The position of your own car on the field.
-- 3D Velocity: The velocity of your own car. Shows your speed in the x, y, and z directions.
+- 3D location: The position of your own car on the field.
+- 3D velocity: The velocity of your own car. Shows your speed in the x, y, and z directions.
 - Degrees to target: This block tells you how many degrees to the left or right your car would need to steer in order to line up with a certain target (like the ball, or a goal, or any x, y, z location).
 - 3D pitch: The current pitch of your car.
 - 3D roll: The current roll of your car.
 - Boost amount: How much boost your car currently has in its meter. Goes from 0 to 100.
+- Defending side: -1 if you bot is on blue team, 1 if you're on orange. Note that this is not very useful anymore, because now the system will pretend you're always on blue team. You can make a scratch program that only thinks from the blue perspective, and it will work fine on both teams.
+- 3D location of ___: Gives the position on the field of any car, or the ball. Can also give the velocity instead. Your own car will not be in the list, because there are `3D location` and `3D velocity` blocks for that already.
 
 Frequently asked question: Where's 3D yaw? It was never added because the "direction" block in the motion section works well enough in most situations.
+
+## Operators
 
 ![](https://imgur.com/aPNkW7G.png)
 
