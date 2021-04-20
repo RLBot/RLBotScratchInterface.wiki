@@ -53,4 +53,12 @@ Frequently asked question: Where's 3D yaw? It was never added because the "direc
 - Vector __ - __: Subtract two vectors. This is useful for making a vector that points to the first input, from the second input.
 - Magnitude of __: Gives the length of a vector. Useful for finding out a distance or a speed.
 - Vector __ __ __: Makes a vector from x, y, and z values you enter. If you leave any blank they will be considered zero.
-- Vector from text: Makes a vector based on text in the format (0, 0, 0). This is useful for getting back to a vector shape if you're trying to use one stored in a variable.
+- Vector from text __: Makes a vector based on text in the format (0, 0, 0). This is useful for getting back to a vector shape if you're trying to use one stored in a variable.
+- X of __: gives the x part of the vector as a number.
+- Y of __: gives the y part of the vector as a number.
+- Z of __: gives the z part of the vector as a number.
+- __ normalized: resizes the vector so it has a length of 1.
+- __ scaled by __: resizes the vector by multiplying by the given number.
+- __ limited between __ and __: if the number is outside the given range, the block will change it to the closest end of the range. 
+   - 3 limited between -1 and 1 gives 1. 
+   - 0.5 limited between -1 and 1 gives 0.5.
