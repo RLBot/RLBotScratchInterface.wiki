@@ -48,3 +48,9 @@ Frequently asked question: Where's 3D yaw? It was never added because the "direc
 ![](https://imgur.com/aPNkW7G.png)
 
 ![](https://imgur.com/pDawRKu.png)
+
+- Vector __ + __: Adds two vectors together. Useful if you want a location that's offset from the car or ball.
+- Vector __ - __: Subtract two vectors. This is useful for making a vector that points to the first input, from the second input.
+- Magnitude of __: Gives the length of a vector. Useful for finding out a distance or a speed.
+- Vector __ __ __: Makes a vector from x, y, and z values you enter. If you leave any blank they will be considered zero.
+- Vector from text: Makes a vector based on text in the format (0, 0, 0). This is useful for getting back to a vector shape if you're trying to use one stored in a variable.
