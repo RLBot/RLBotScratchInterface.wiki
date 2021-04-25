@@ -24,6 +24,12 @@ These controls are normally done with buttons on a gamepad. The blocks can be "c
 - Handbrake: Controls the handbrake button. Also known as "power slide."
 - Use item: Controls the "use item" button. This is for rumble / spike rush game modes.
 
+### The Virtual Gamepad
+![](https://imgur.com/bzcU8Zw.png)
+
+We show the current state of the virtual gamepad which Scratch uses to control the car inside Rocket League. It's there to build intuition about how the motion blocks translate into car behaviors.
+
+
 ## Sensing
 
 These blocks give you information about what's going on in Rocket League. A lot of them are shaped like an arrow, which means they have information in (x, y, z) format (also known as a vector).
